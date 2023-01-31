@@ -1,0 +1,5 @@
+[gerrit]
+host=review.calyxos.org
+port=29418
+project=CalyxOS/platform_prebuilts_clang_kernel_linux-x86_clang-r416183b
+defaultbranch=android13
